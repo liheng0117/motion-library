@@ -1,0 +1,31 @@
+{
+  "name": "motion-library",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "夏夏动效库的开源衍生组件库：完整上游归档 + 统一 API 的精选组件 + 中文演示文档站",
+  "scripts": {
+    "prepare:assets": "node scripts/prepare.mjs",
+    "predev": "node scripts/prepare.mjs",
+    "dev": "vite",
+    "prebuild": "node scripts/prepare.mjs && node scripts/verify.mjs",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "import:curated": "node scripts/import-curated.mjs",
+    "verify": "node scripts/prepare.mjs && node scripts/verify.mjs",
+    "check": "tsc --noEmit && npm run verify"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "^5.1.0",
+    "fflate": "^0.8.2",
+    "typescript": "^5.9.0",
+    "vite": "^8.0.0"
+  }
+}

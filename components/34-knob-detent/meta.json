@@ -1,0 +1,38 @@
+{
+  "id": "34-knob-detent",
+  "name": "磁吸换挡",
+  "note": 34,
+  "category": "旋钮",
+  "tags": [
+    "旋钮",
+    "挡位",
+    "输入",
+    "Canvas 2D"
+  ],
+  "summary": "带磁吸挡位的旋钮，松手后会回弹吸附到最近的刻度。",
+  "api": {
+    "global": "XiaxiaKnobs",
+    "member": "detent",
+    "canvas": [
+      1200,
+      900
+    ],
+    "defaults": {
+      "value": 0.6666666666666666
+    }
+  },
+  "license": "MIT",
+  "upstream": {
+    "repo": "https://github.com/xiaxia-motion/xiaxia-motion-library",
+    "commit": "6f437f831b54206a1e740b259450516c42c61869",
+    "zip": "zips/34-knob-detent.zip",
+    "sourceFile": "独立组件/34-knob-detent/effect.js",
+    "name": "磁吸换挡"
+  },
+  "files": [
+    "LICENSE.txt",
+    "README.md",
+    "effect.js",
+    "提示词.txt"
+  ]
+}

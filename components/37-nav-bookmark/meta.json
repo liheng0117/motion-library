@@ -1,0 +1,40 @@
+{
+  "id": "37-nav-bookmark",
+  "name": "抽屉书签",
+  "note": 37,
+  "category": "底部导航",
+  "tags": [
+    "底部导航",
+    "书签",
+    "移动端",
+    "Canvas 2D"
+  ],
+  "summary": "选中项像书签一样从底部抽屉里抽出，适合底部导航栏。",
+  "api": {
+    "global": "XiaxiaNav",
+    "member": "bookmark",
+    "canvas": [
+      1440,
+      600
+    ],
+    "defaults": {
+      "initial": 0,
+      "compact": true,
+      "transparent": true
+    }
+  },
+  "license": "MIT",
+  "upstream": {
+    "repo": "https://github.com/xiaxia-motion/xiaxia-motion-library",
+    "commit": "6f437f831b54206a1e740b259450516c42c61869",
+    "zip": "zips/37-nav-bookmark.zip",
+    "sourceFile": "独立组件/37-nav-bookmark/effect.js",
+    "name": "抽屉书签"
+  },
+  "files": [
+    "LICENSE.txt",
+    "README.md",
+    "effect.js",
+    "提示词.txt"
+  ]
+}

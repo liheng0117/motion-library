@@ -1,0 +1,38 @@
+{
+  "id": "39-color-fan",
+  "name": "纸扇色卡",
+  "note": 39,
+  "category": "选色器",
+  "tags": [
+    "选色器",
+    "颜色",
+    "纸扇",
+    "Canvas 2D"
+  ],
+  "summary": "像展开纸扇一样挑选颜色，适合主题色与标签色选择。",
+  "api": {
+    "global": "XiaxiaColor",
+    "member": "fan",
+    "canvas": [
+      1440,
+      1080
+    ],
+    "defaults": {
+      "initial": 0
+    }
+  },
+  "license": "MIT",
+  "upstream": {
+    "repo": "https://github.com/xiaxia-motion/xiaxia-motion-library",
+    "commit": "6f437f831b54206a1e740b259450516c42c61869",
+    "zip": "zips/39-color-fan.zip",
+    "sourceFile": "独立组件/39-color-fan/effect.js",
+    "name": "纸扇色卡"
+  },
+  "files": [
+    "LICENSE.txt",
+    "README.md",
+    "effect.js",
+    "提示词.txt"
+  ]
+}

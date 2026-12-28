@@ -1,0 +1,41 @@
+{
+  "id": "33-slider-range",
+  "name": "双头滑块",
+  "note": 33,
+  "category": "滑块",
+  "tags": [
+    "滑块",
+    "区间选择",
+    "输入",
+    "Canvas 2D"
+  ],
+  "summary": "两个把手分别拖动，形成一段可调整的区间。",
+  "api": {
+    "global": "XiaxiaSliders",
+    "member": "range",
+    "canvas": [
+      1200,
+      900
+    ],
+    "defaults": {
+      "value": [
+        0.2,
+        0.8
+      ]
+    }
+  },
+  "license": "MIT",
+  "upstream": {
+    "repo": "https://github.com/xiaxia-motion/xiaxia-motion-library",
+    "commit": "6f437f831b54206a1e740b259450516c42c61869",
+    "zip": "zips/33-slider-range.zip",
+    "sourceFile": "独立组件/33-slider-range/effect.js",
+    "name": "双头滑块"
+  },
+  "files": [
+    "LICENSE.txt",
+    "README.md",
+    "effect.js",
+    "提示词.txt"
+  ]
+}

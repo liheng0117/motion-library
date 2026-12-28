@@ -1,0 +1,30 @@
+# 来源与第三方声明
+
+本项目的动效组件与原始文档来自开源项目：
+
+- 上游仓库：<https://github.com/xiaxia-motion/xiaxia-motion-library>
+- 上游快照提交：`6f437f831b54206a1e740b259450516c42c61869`（2026-12-28）
+- 上游作者：夏夏的AI灵感
+- 上游许可：MIT（原文见 `upstream/LICENSE` 与 `LICENSE`）
+
+`upstream/` 目录保留上游仓库的完整快照，仅供归档、来源追溯与本地预览；其中每个组件包原样保留其 `LICENSE.txt`、README 与提示词。`components/` 目录中的组件取自上游对应 ZIP 包，保留原有 `LICENSE.txt`，并在各自的 `meta.json` 中记录了来源 ZIP、接口与标签。
+
+## 修改说明
+
+本项目在原作品基础上补充了：
+
+- 统一的中文演示文档站（`src/`），支持搜索、筛选、预览、源码与提示词复制；
+- 框架无关的组件挂载封装（`src/lib/motion.ts`）与首批精选组件元数据（`components/`）；
+- 上游同步与资源生成脚本（`scripts/`）。
+
+原有代码与素材的版权归原作者所有；本项目新增代码同样以 MIT 许可发布，详见 `LICENSE`。
+
+## 第三方依赖与素材
+
+各组件包内已保留其自身依赖与素材的许可文件，使用时请一并遵守。上游 `TECHNICAL.md` 与各组件 README 记录了以下第三方内容：
+
+- **React / ReactDOM**：MIT，随部分早期组件 ZIP 附带；
+- **Three.js**：MIT，部分 3D 组件 ZIP 内附；
+- **Outfit 字体**：SIL Open Font License 1.1，例如 `23-card-*` 组件包内的 `assets/Outfit-OFL.txt`；
+- **其他第三方素材**：部分组件包含独立署名的摄影或图形素材（例如 `20-brut-*` 内的 CC BY-SA 图片），具体署名与许可见对应 ZIP 包内说明；
+- **文档站依赖**：React、Vite、TypeScript、fflate，均为 MIT 许可。

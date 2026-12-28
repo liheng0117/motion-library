@@ -1,0 +1,40 @@
+{
+  "id": "38-count-flip",
+  "name": "机械翻页",
+  "note": 38,
+  "category": "计数",
+  "tags": [
+    "计数",
+    "翻页",
+    "拟物",
+    "Canvas 2D"
+  ],
+  "summary": "机械翻页牌式的数字变化，适合计数、比分与库存展示。",
+  "api": {
+    "global": "XiaxiaCount",
+    "member": "flip",
+    "canvas": [
+      1440,
+      680
+    ],
+    "defaults": {
+      "initial": 1,
+      "compact": true,
+      "transparent": true
+    }
+  },
+  "license": "MIT",
+  "upstream": {
+    "repo": "https://github.com/xiaxia-motion/xiaxia-motion-library",
+    "commit": "6f437f831b54206a1e740b259450516c42c61869",
+    "zip": "zips/38-count-flip.zip",
+    "sourceFile": "独立组件/38-count-flip/effect.js",
+    "name": "机械翻页"
+  },
+  "files": [
+    "LICENSE.txt",
+    "README.md",
+    "effect.js",
+    "提示词.txt"
+  ]
+}

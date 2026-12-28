@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.DS_Store
+*.log
+.wrangler/
+
+# 由 scripts/prepare.mjs 从 upstream/ 生成
+public/previews/
+public/source/
+src/data/generated.json

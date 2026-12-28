@@ -1,0 +1,36 @@
+{
+  "id": "36-pull-lamp",
+  "name": "拉绳开灯",
+  "note": 36,
+  "category": "下拉刷新",
+  "tags": [
+    "下拉刷新",
+    "手势",
+    "开关",
+    "Canvas 2D"
+  ],
+  "summary": "拉下珠链，松手点亮玻璃灯泡，把刷新动作做成一个开关。",
+  "api": {
+    "global": "XiaxiaPull",
+    "member": "lamp",
+    "canvas": [
+      960,
+      720
+    ],
+    "defaults": {}
+  },
+  "license": "MIT",
+  "upstream": {
+    "repo": "https://github.com/xiaxia-motion/xiaxia-motion-library",
+    "commit": "6f437f831b54206a1e740b259450516c42c61869",
+    "zip": "zips/36-pull-lamp.zip",
+    "sourceFile": "独立组件/36-pull-lamp/effect.js",
+    "name": "拉绳开灯"
+  },
+  "files": [
+    "LICENSE.txt",
+    "README.md",
+    "effect.js",
+    "提示词.txt"
+  ]
+}

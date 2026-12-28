@@ -1,0 +1,38 @@
+{
+  "id": "34-knob-amplifier",
+  "name": "复古音响",
+  "note": 34,
+  "category": "旋钮",
+  "tags": [
+    "旋钮",
+    "音量",
+    "拟物",
+    "Canvas 2D"
+  ],
+  "summary": "老式音响旋钮，转动时带刻度、阻尼与轻微机械感。",
+  "api": {
+    "global": "XiaxiaKnobs",
+    "member": "amplifier",
+    "canvas": [
+      1200,
+      900
+    ],
+    "defaults": {
+      "value": 0.6
+    }
+  },
+  "license": "MIT",
+  "upstream": {
+    "repo": "https://github.com/xiaxia-motion/xiaxia-motion-library",
+    "commit": "6f437f831b54206a1e740b259450516c42c61869",
+    "zip": "zips/34-knob-amplifier.zip",
+    "sourceFile": "独立组件/34-knob-amplifier/effect.js",
+    "name": "复古音响"
+  },
+  "files": [
+    "LICENSE.txt",
+    "README.md",
+    "effect.js",
+    "提示词.txt"
+  ]
+}

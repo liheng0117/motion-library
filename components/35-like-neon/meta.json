@@ -1,0 +1,36 @@
+{
+  "id": "35-like-neon",
+  "name": "霓虹通电",
+  "note": 35,
+  "category": "点赞",
+  "tags": [
+    "点赞",
+    "按钮",
+    "霓虹",
+    "Canvas 2D"
+  ],
+  "summary": "点三下，让霓虹心亮到 520，暗色界面里的高对比反馈。",
+  "api": {
+    "global": "XiaxiaLikes",
+    "member": "neon",
+    "canvas": [
+      960,
+      720
+    ],
+    "defaults": {}
+  },
+  "license": "MIT",
+  "upstream": {
+    "repo": "https://github.com/xiaxia-motion/xiaxia-motion-library",
+    "commit": "6f437f831b54206a1e740b259450516c42c61869",
+    "zip": "zips/35-like-neon.zip",
+    "sourceFile": "独立组件/35-like-neon/effect.js",
+    "name": "霓虹通电"
+  },
+  "files": [
+    "LICENSE.txt",
+    "README.md",
+    "effect.js",
+    "提示词.txt"
+  ]
+}

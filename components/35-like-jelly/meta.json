@@ -1,0 +1,36 @@
+{
+  "id": "35-like-jelly",
+  "name": "果冻爆赞",
+  "note": 35,
+  "category": "点赞",
+  "tags": [
+    "点赞",
+    "按钮",
+    "果冻",
+    "Canvas 2D"
+  ],
+  "summary": "连按三下，让果冻心冲破一千，适合做轻量反馈按钮。",
+  "api": {
+    "global": "XiaxiaLikes",
+    "member": "jelly",
+    "canvas": [
+      960,
+      720
+    ],
+    "defaults": {}
+  },
+  "license": "MIT",
+  "upstream": {
+    "repo": "https://github.com/xiaxia-motion/xiaxia-motion-library",
+    "commit": "6f437f831b54206a1e740b259450516c42c61869",
+    "zip": "zips/35-like-jelly.zip",
+    "sourceFile": "独立组件/35-like-jelly/effect.js",
+    "name": "果冻爆赞"
+  },
+  "files": [
+    "LICENSE.txt",
+    "README.md",
+    "effect.js",
+    "提示词.txt"
+  ]
+}

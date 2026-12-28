@@ -1,0 +1,38 @@
+{
+  "id": "39-color-beads",
+  "name": "浮起色珠",
+  "note": 39,
+  "category": "选色器",
+  "tags": [
+    "选色器",
+    "颜色",
+    "拾色",
+    "Canvas 2D"
+  ],
+  "summary": "沿着七颗色珠滑动，看白勾跟着下一颗色珠浮起。",
+  "api": {
+    "global": "XiaxiaColor",
+    "member": "beads",
+    "canvas": [
+      1440,
+      1080
+    ],
+    "defaults": {
+      "initial": 0
+    }
+  },
+  "license": "MIT",
+  "upstream": {
+    "repo": "https://github.com/xiaxia-motion/xiaxia-motion-library",
+    "commit": "6f437f831b54206a1e740b259450516c42c61869",
+    "zip": "zips/39-color-beads.zip",
+    "sourceFile": "独立组件/39-color-beads/effect.js",
+    "name": "浮起色珠"
+  },
+  "files": [
+    "LICENSE.txt",
+    "README.md",
+    "effect.js",
+    "提示词.txt"
+  ]
+}

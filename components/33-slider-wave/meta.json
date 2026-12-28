@@ -1,0 +1,38 @@
+{
+  "id": "33-slider-wave",
+  "name": "音浪滑块",
+  "note": 33,
+  "category": "滑块",
+  "tags": [
+    "滑块",
+    "输入",
+    "声音反馈",
+    "Canvas 2D"
+  ],
+  "summary": "拖过蓝色音浪，滑钮会随位置停靠并发出轻微反馈。",
+  "api": {
+    "global": "XiaxiaSliders",
+    "member": "wave",
+    "canvas": [
+      1200,
+      900
+    ],
+    "defaults": {
+      "value": 0.72
+    }
+  },
+  "license": "MIT",
+  "upstream": {
+    "repo": "https://github.com/xiaxia-motion/xiaxia-motion-library",
+    "commit": "6f437f831b54206a1e740b259450516c42c61869",
+    "zip": "zips/33-slider-wave.zip",
+    "sourceFile": "独立组件/33-slider-wave/effect.js",
+    "name": "音浪滑块"
+  },
+  "files": [
+    "LICENSE.txt",
+    "README.md",
+    "effect.js",
+    "提示词.txt"
+  ]
+}

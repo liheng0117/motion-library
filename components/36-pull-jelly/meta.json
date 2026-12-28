@@ -1,0 +1,36 @@
+{
+  "id": "36-pull-jelly",
+  "name": "果冻拉环",
+  "note": 36,
+  "category": "下拉刷新",
+  "tags": [
+    "下拉刷新",
+    "手势",
+    "果冻",
+    "Canvas 2D"
+  ],
+  "summary": "下拉蓝色果冻，松手后箭头变成对勾，适合作为刷新指示。",
+  "api": {
+    "global": "XiaxiaPull",
+    "member": "jelly",
+    "canvas": [
+      960,
+      720
+    ],
+    "defaults": {}
+  },
+  "license": "MIT",
+  "upstream": {
+    "repo": "https://github.com/xiaxia-motion/xiaxia-motion-library",
+    "commit": "6f437f831b54206a1e740b259450516c42c61869",
+    "zip": "zips/36-pull-jelly.zip",
+    "sourceFile": "独立组件/36-pull-jelly/effect.js",
+    "name": "果冻拉环"
+  },
+  "files": [
+    "LICENSE.txt",
+    "README.md",
+    "effect.js",
+    "提示词.txt"
+  ]
+}

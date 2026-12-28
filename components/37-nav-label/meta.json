@@ -1,0 +1,40 @@
+{
+  "id": "37-nav-label",
+  "name": "伸缩标签",
+  "note": 37,
+  "category": "底部导航",
+  "tags": [
+    "底部导航",
+    "标签",
+    "移动端",
+    "Canvas 2D"
+  ],
+  "summary": "点按图标，让黑色标签展开，给当前页面名字腾出位置。",
+  "api": {
+    "global": "XiaxiaNav",
+    "member": "label",
+    "canvas": [
+      1440,
+      600
+    ],
+    "defaults": {
+      "initial": 0,
+      "compact": true,
+      "transparent": true
+    }
+  },
+  "license": "MIT",
+  "upstream": {
+    "repo": "https://github.com/xiaxia-motion/xiaxia-motion-library",
+    "commit": "6f437f831b54206a1e740b259450516c42c61869",
+    "zip": "zips/37-nav-label.zip",
+    "sourceFile": "独立组件/37-nav-label/effect.js",
+    "name": "伸缩标签"
+  },
+  "files": [
+    "LICENSE.txt",
+    "README.md",
+    "effect.js",
+    "提示词.txt"
+  ]
+}

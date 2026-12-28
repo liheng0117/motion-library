@@ -1,0 +1,198 @@
+[
+  {
+    "id": "33-slider-wave",
+    "name": "音浪滑块",
+    "note": 33,
+    "category": "滑块",
+    "tags": ["滑块", "输入", "声音反馈", "Canvas 2D"],
+    "summary": "拖过蓝色音浪，滑钮会随位置停靠并发出轻微反馈。",
+    "api": {
+      "global": "XiaxiaSliders",
+      "member": "wave",
+      "canvas": [1200, 900],
+      "defaults": { "value": 0.72 }
+    }
+  },
+  {
+    "id": "33-slider-range",
+    "name": "双头滑块",
+    "note": 33,
+    "category": "滑块",
+    "tags": ["滑块", "区间选择", "输入", "Canvas 2D"],
+    "summary": "两个把手分别拖动，形成一段可调整的区间。",
+    "api": {
+      "global": "XiaxiaSliders",
+      "member": "range",
+      "canvas": [1200, 900],
+      "defaults": { "value": [0.2, 0.8] }
+    }
+  },
+  {
+    "id": "34-knob-detent",
+    "name": "磁吸换挡",
+    "note": 34,
+    "category": "旋钮",
+    "tags": ["旋钮", "挡位", "输入", "Canvas 2D"],
+    "summary": "带磁吸挡位的旋钮，松手后会回弹吸附到最近的刻度。",
+    "api": {
+      "global": "XiaxiaKnobs",
+      "member": "detent",
+      "canvas": [1200, 900],
+      "defaults": { "value": 0.6666666666666666 }
+    }
+  },
+  {
+    "id": "34-knob-amplifier",
+    "name": "复古音响",
+    "note": 34,
+    "category": "旋钮",
+    "tags": ["旋钮", "音量", "拟物", "Canvas 2D"],
+    "summary": "老式音响旋钮，转动时带刻度、阻尼与轻微机械感。",
+    "api": {
+      "global": "XiaxiaKnobs",
+      "member": "amplifier",
+      "canvas": [1200, 900],
+      "defaults": { "value": 0.6 }
+    }
+  },
+  {
+    "id": "35-like-jelly",
+    "name": "果冻爆赞",
+    "note": 35,
+    "category": "点赞",
+    "tags": ["点赞", "按钮", "果冻", "Canvas 2D"],
+    "summary": "连按三下，让果冻心冲破一千，适合做轻量反馈按钮。",
+    "api": {
+      "global": "XiaxiaLikes",
+      "member": "jelly",
+      "canvas": [960, 720],
+      "defaults": {}
+    }
+  },
+  {
+    "id": "35-like-neon",
+    "name": "霓虹通电",
+    "note": 35,
+    "category": "点赞",
+    "tags": ["点赞", "按钮", "霓虹", "Canvas 2D"],
+    "summary": "点三下，让霓虹心亮到 520，暗色界面里的高对比反馈。",
+    "api": {
+      "global": "XiaxiaLikes",
+      "member": "neon",
+      "canvas": [960, 720],
+      "defaults": {}
+    }
+  },
+  {
+    "id": "36-pull-jelly",
+    "name": "果冻拉环",
+    "note": 36,
+    "category": "下拉刷新",
+    "tags": ["下拉刷新", "手势", "果冻", "Canvas 2D"],
+    "summary": "下拉蓝色果冻，松手后箭头变成对勾，适合作为刷新指示。",
+    "api": {
+      "global": "XiaxiaPull",
+      "member": "jelly",
+      "canvas": [960, 720],
+      "defaults": {}
+    }
+  },
+  {
+    "id": "36-pull-lamp",
+    "name": "拉绳开灯",
+    "note": 36,
+    "category": "下拉刷新",
+    "tags": ["下拉刷新", "手势", "开关", "Canvas 2D"],
+    "summary": "拉下珠链，松手点亮玻璃灯泡，把刷新动作做成一个开关。",
+    "api": {
+      "global": "XiaxiaPull",
+      "member": "lamp",
+      "canvas": [960, 720],
+      "defaults": {}
+    }
+  },
+  {
+    "id": "37-nav-label",
+    "name": "伸缩标签",
+    "note": 37,
+    "category": "底部导航",
+    "tags": ["底部导航", "标签", "移动端", "Canvas 2D"],
+    "summary": "点按图标，让黑色标签展开，给当前页面名字腾出位置。",
+    "api": {
+      "global": "XiaxiaNav",
+      "member": "label",
+      "canvas": [1440, 600],
+      "defaults": { "initial": 0, "compact": true, "transparent": true }
+    }
+  },
+  {
+    "id": "37-nav-bookmark",
+    "name": "抽屉书签",
+    "note": 37,
+    "category": "底部导航",
+    "tags": ["底部导航", "书签", "移动端", "Canvas 2D"],
+    "summary": "选中项像书签一样从底部抽屉里抽出，适合底部导航栏。",
+    "api": {
+      "global": "XiaxiaNav",
+      "member": "bookmark",
+      "canvas": [1440, 600],
+      "defaults": { "initial": 0, "compact": true, "transparent": true }
+    }
+  },
+  {
+    "id": "38-count-roll",
+    "name": "回弹滚字",
+    "note": 38,
+    "category": "计数",
+    "tags": ["计数", "数字", "输入", "Canvas 2D"],
+    "summary": "点按瓷白按键，数字滚过窗口再轻轻回弹，可作步进器或计数器。",
+    "api": {
+      "global": "XiaxiaCount",
+      "member": "roll",
+      "canvas": [1440, 680],
+      "defaults": { "initial": 1, "compact": true, "transparent": true }
+    }
+  },
+  {
+    "id": "38-count-flip",
+    "name": "机械翻页",
+    "note": 38,
+    "category": "计数",
+    "tags": ["计数", "翻页", "拟物", "Canvas 2D"],
+    "summary": "机械翻页牌式的数字变化，适合计数、比分与库存展示。",
+    "api": {
+      "global": "XiaxiaCount",
+      "member": "flip",
+      "canvas": [1440, 680],
+      "defaults": { "initial": 1, "compact": true, "transparent": true }
+    }
+  },
+  {
+    "id": "39-color-beads",
+    "name": "浮起色珠",
+    "note": 39,
+    "category": "选色器",
+    "tags": ["选色器", "颜色", "拾色", "Canvas 2D"],
+    "summary": "沿着七颗色珠滑动，看白勾跟着下一颗色珠浮起。",
+    "api": {
+      "global": "XiaxiaColor",
+      "member": "beads",
+      "canvas": [1440, 1080],
+      "defaults": { "initial": 0 }
+    }
+  },
+  {
+    "id": "39-color-fan",
+    "name": "纸扇色卡",
+    "note": 39,
+    "category": "选色器",
+    "tags": ["选色器", "颜色", "纸扇", "Canvas 2D"],
+    "summary": "像展开纸扇一样挑选颜色，适合主题色与标签色选择。",
+    "api": {
+      "global": "XiaxiaColor",
+      "member": "fan",
+      "canvas": [1440, 1080],
+      "defaults": { "initial": 0 }
+    }
+  }
+]
